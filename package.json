@@ -27,7 +27,7 @@
   "dependencies": {
     "commander": "9.3.0",
     "fs-extra": "1.0.0",
-    "inquirer": "7.3.3",
+    "inquirer": "13.1.0",
     "lodash": "4.17.21",
     "replace-in-file": "7.0.2"
   }
