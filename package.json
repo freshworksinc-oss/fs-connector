@@ -29,6 +29,6 @@
     "fs-extra": "1.0.0",
     "inquirer": "7.3.3",
     "lodash": "4.17.21",
-    "replace-in-file": "7.0.2"
+    "replace-in-file": "8.4.0"
   }
 }
