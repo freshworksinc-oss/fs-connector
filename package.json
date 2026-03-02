@@ -28,7 +28,7 @@
     "commander": "9.3.0",
     "fs-extra": "1.0.0",
     "inquirer": "7.3.3",
-    "lodash": "4.17.21",
+    "lodash": "4.17.23",
     "replace-in-file": "7.0.2"
   }
 }
